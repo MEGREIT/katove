@@ -1,1 +1,14 @@
-{ "name": "echelon", "private": true, "type": "module" }
+{
+  "name": "echelon-local-mirror",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "mirror": "node tools/mirror.mjs",
+    "start": "node server.mjs",
+    "verify": "node tools/verify.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.60.0"
+  }
+}
